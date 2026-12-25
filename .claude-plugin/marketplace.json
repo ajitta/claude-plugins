@@ -34,21 +34,8 @@
         "url": "https://github.com/ajitta/dialectic-skills.git",
         "path": "plugins/dia"
       },
-      "description": "Thirteen reasoning-and-review skills plus the dia router: goal confirmation (skopos), Socratic elenchus and inquiry (quaestio), reductio, internal critique, argument warrants, counterexamples, counterplans, a single review pass (emend), verification-gated rounds, adjudicating review reports, rules for text a model follows (regula), and deepening a request as a field's top practitioners would; a skill starts when the message begins with dia or its name.",
+      "description": "Thirteen reasoning-and-review skills, each a function with one purpose: showing what is asked and the result it is for before work (skopos), doing a task for its outcome with an outside check (techne), a single review pass (emend), review rounds that move only on outside evidence (ratchet), rules for text a model follows (regula), internal critique (negative), reductio, argument warrants, counterexamples to a universal claim (conjecture), counterplans, rulings on reports about a target (adjudicate), and two questioning dialogues (elenchus, quaestio); plus dia, which calls them and, where independent agents are available, has a target criticised by the critics you name, or three it chooses, and the reports that come back judged by a separate agent. A skill starts when its name starts the message.",
       "category": "productivity"
-    },
-    {
-      "name": "dia-panel",
-      "source": {
-        "source": "git-subdir",
-        "url": "https://github.com/ajitta/dialectic-skills.git",
-        "path": "companions/dia-panel"
-      },
-      "description": "Claude Code only: two workflows. review-panel runs the four dia review lenses on one document in parallel and has dia-adjudicate judge their whole reports twice, in two orders; judge makes the same two judgments on reports written elsewhere. Installs dia with it.",
-      "category": "productivity",
-      "dependencies": [
-        "dia"
-      ]
     },
     {
       "name": "karpathy-regula",
@@ -59,6 +46,29 @@
       },
       "description": "Karpathy's coding guidelines, revised with dia-regula, plus rules on a request's outcome and verified completion.",
       "category": "productivity"
+    },
+    {
+      "name": "communicative-rationality",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/ajitta/communicative-rationality.git",
+        "path": "plugins/communicative-rationality"
+      },
+      "description": "Habermas's communicative rationality as a skill you call by name: from then on, every reply states the purpose behind the request, separates fact from judgment, tests rules that affect others against principle (D), and against (U) when they are moral norms, and reports only checks that happened.",
+      "category": "productivity"
+    },
+    {
+      "name": "claim-routing",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/ajitta/communicative-rationality.git",
+        "path": "plugins/claim-routing"
+      },
+      "description": "Four skills you call by name, each for a moment when a claim needs its own kind of reason: a ledger of the claims an output makes, a contract before delegating work, an audit of a work report against its records, and a consent check before a decision that affects other people.",
+      "category": "productivity"
     }
-  ]
+  ],
+  "renames": {
+    "dia-panel": null
+  }
 }
